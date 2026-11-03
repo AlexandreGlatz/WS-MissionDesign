@@ -2,10 +2,12 @@ Quest 1
 
 Player comes out, captain of the ship comes out and conversate -
 Player: Are you the captain of the ship? If so, what happened?
-Captain: Yes, I am the captain of the ship. When I was passing by, I was informed that there is a lighthouse nearby and when I tried to contact them, there was no response. Our vision was blocked due to the severe fog and when it was clear, the lighthouse was really close to our ship and near to crashing. When I tried for the brakes, the brakes were not responding and we came so fast that we nearly crashed into the island and somehow, I changed the direction of the ship to here and the current slowed our ship so that it did not crashed here.
+Captain: Yes, I am the captain of the ship. When I was passing by, I was informed that there is a lighthouse nearby and when I tried to contact them, there was no response. Our vision was blocked due to the severe fog and when it was clear, the lighthouse was really close to our ship and near to crashing. When I tried for the brakes, there was a voice in my head that whispered to crash into the lighthouse island and we came so fast that we nearly crashed into the island and somehow, I got my conscious back and changed the direction of the ship to here and the current slowed our ship so that it did not crashed here.
 Player: Whoa.... That was a close one. Good thing that nothing bad happened.
-Captain: Yeah, I am going to check on everyone is okay and contact the ship authorities and the town authorities of everything happened.
-Player: Okay, cool. Good work!!
+Captain: Yeah, I am going to check on everyone is okay and contact the ship authorities and the town authorities of everything happened. Could you just check on the lighthouse if something is wrong there? 
+Player: Yeah, I could do that. I am currently planning for a trip myself so it will better to check. But where could I go and ask the details of the lighthouse?
+Captain: You could ask the dock workers here. I have heard that they are very friendly.
+Player: Okay, cool. Good work by the way!!
 
 Player saw a dock worker and asks him about the light house - 
 Player: How long have you been working here?
