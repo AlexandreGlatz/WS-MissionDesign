@@ -17,3 +17,4 @@ Dock Worker: Yes, it turns off some time and turns on automatically. This event 
 Player: So, could I just go and check the lighthouse and make sure everything is fine out there??
 Dock Worker: No, no one is allowed on the island without any permission, so you need to [mayor or any govt official] to get the permission for going there. And by the way, I have so much work to do so just leave.
 Player: Ok, Ok. I am going, don't worry. 
+
