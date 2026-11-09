@@ -1,0 +1,50 @@
+[
+	{
+		"Name": "Greetings",
+		"text": "Hello Adventurer !",
+		"options": [
+			{
+				"OptionText": "Hello !",
+				"NextDialogueName": "Quest"
+			},
+			{
+				"OptionText": "How are you ?",
+				"NextDialogueName": "Fine"
+			}
+		]
+	},
+	{
+		"Name": "Quest",
+		"text": "Fetch me back my sheeps please !",
+		"options": [
+			{
+				"OptionText": "I'll do it !",
+				"NextDialogueName": "RewardExplaination"
+			},
+			{
+				"OptionText": "What will I earn from this ?",
+				"NextDialogueName": "RewardExplaination"
+			}
+		]
+	},
+	{
+		"Name": "Fine",
+		"text": "I'm alright thank you !",
+		"options": [
+			{
+				"OptionText": "I see...",
+				"NextDialogueName": "Quest"
+			}
+		]
+	},
+	{
+		"Name": "RewardExplaination",
+		"text": "You will earn 10 Golds for this quest !",
+		"options": [
+			{
+				"OptionText": "I'll be on my way",
+				"NextDialogueName": "END"
+			}
+		]
+	}
+]
