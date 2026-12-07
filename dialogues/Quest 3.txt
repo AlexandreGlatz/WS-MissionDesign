@@ -1,0 +1,82 @@
+This starts with the conversation between the player and Elizabeth. (Woman on the shipwreck island)
+Player: Where am I? Who are you? What just happened?
+Elizabeth: Calm down, calm down. You are safe now. You were on a journey somewhere and you got caught in the middle of the storm. Lucky for you, you washed ashore here. This is a small island called shipwreck island and only a few people lives here.
+Player: Yeah, all happened so fast that I cannot wrap my head around but now I remember everything. Wait,.......... Who are you and why are you here?
+Elizabeth: Hello, I am Elizabeth and I live here due to my circumstances.
+Player: Oh, okay. 
+
+[Player wakes up and try to walk and he succeeds. He went outside and looked for his ship. The ship is not completely wrecked but he was devastated at the current shape of the ship]  
+
+Elizabeth: Its okay. It could be bad and let me look at things what are damaged.
+[Elizabeth looked at the ship and only the wheel of the ship was missing.]
+Elizabeth: Wow. Only the wheel is missing. You can find it somewhere here.
+
+[Player searches for the wheel, either he could find it in a wrecked ship nearby or go ask a crab:)] 
+{I could not come to a conclusion whether we should do a two ending game or a single ending so I am just going to put the both options here so we could come to an understanding}
+[If player picks not to search for the wheel, a crab approaches him and asks him]-
+
+Option 1: 
+
+Crab: Can I help you with something?
+Player: Yes, do you have a steering wheel for the ship?
+Crab: Yes, but I need something from you as well.
+Player: I dont have nothing so maybe I could do something for you?
+Crab: Yup that works, So there is a human here who find, kill and eat my friends here. I need you to take care of him.
+Player: Do you mean kill him?
+Crab: Maybe, maybe. If you do that for me, I will give you a brand new wheel for your ship.
+Player: I do not know.
+Crab: Take your time and do. I will be here waiting for you.
+
+[Player moves away from the crab and still have 2 choices: 
+1. Kill the npc
+2. Find the wheel himself]
+
+1. Kill the npc-
+
+Player walks to the npc home and he found him doing something. The npc is facing the opposite side so that he could not see the player coming and the player just kills the npc with an attack.
+Then he goes back to the crab to share the news-
+Player: I did what you asked so can I have my wheel now?
+Crab:(Sees the blood on the player) Yes, now you can have you wheel.
+Player gets the wheel and crab walks towards the npc's home.
+
+2. Find the wheel himself-
+
+Player walks to the wrecked ship one by one and finds a wheel from somewhere there.
+
+{When you take the 1 in option 1, the ending will be that the player becomes the new watcher of the lighthouse. When you take 2, the player could resist the voice and get out of the lighthouse while he can but only for a few seconds.}
+
+Option 2:
+
+Crab: Can I help you with something?
+Player: Yes, do you have a steering wheel for the ship?
+Crab: Yes, but I need something from you as well.
+Player: I dont have nothing so maybe I could do something for you?
+Crab: Yes, I lost my precious jewels around here. Could you find me those?
+Player: Yes, I could help you with that.
+Crab: Then go find it and bring those to me. I will be right back with your wheel.
+
+[Crab goes to get the wheel and player roams around the beach to find the 5 jewels. After finding it the player goes back to the place where he met the crab]
+
+Player: Here is the jewels you lost.
+Crab: Thank you so much. Here is your wheel. It is old but in perfect condition.
+Player: Yes, this is in perfect condition. Pleasure doing business with you.
+Crab: Same here.
+
+{In this, the player does not kill anyone here and the player gets the wheel by collecting jewels for the crab. And at the end, the player becomes the watcher(The ending I like:))}
+
+In either cases, the player gets the wheel and goes to fix his ship. When he is done with that, Elizabeth comes and she asks -
+Elizabeth: Where are you going? Could I come with?
+Player: Yes you can but I am going to the lighthouse at the moment.
+Elizabeth: Oh no do not go. There is something wrong with that place.
+Player: What are you talking about?
+Elizabeth: I was in a ship cruising to (somewhere) when suddenly our ship crashed into that lighthouse island. Our captain and sailors went to check the lighthouse what is wrong with the light and they didn't came back. When we all try to find them, we could not enter the lighthouse. The door was locked. Some of us swim to someplace, and others like me stayed in the ship for a couple of days. After a few days, there was this voice telling me to kill the other passengers and kill myself in the process. At first, the voice was not frequent but as time goes on the voice became louder and more frequent. It made some of the others kill each other and kill themselves. Luckily, I got out of the island when I had the chance and I have been living here ever since.
+Player: Did you ever see the lighthouse watcher? I was told he is always there in the lighthouse.
+Elizabeth: Funny enough, no I have not seen the watcher on the first few months and in one day, someone came here rowing a boat, whispering something to his own, took some stuff from the all around and went back. When I heard the sound, I checked and he was going to the lighthouse. That was the moment that I saw the lighthouse watcher for the first and last time.
+Player: No way, stop with this nonsense. I do not believe a single word you said. Thanks for the help you did but....
+Elizabeth: Why should I lie to you about this stuff?? If you do not believe me, just go and have a look.
+Player: Okay, I will. Thanks for rescuing me.
+Elizabeth: Yeah.
+
+The player goes off from the shipwreck island to the lighthouse island.
+
+

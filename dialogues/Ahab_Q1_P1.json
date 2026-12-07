@@ -1,0 +1,47 @@
+[
+	{
+		"Name": "Start",
+		"text": "Damn it, not again.",
+		"options": [
+			{
+				"OptionText": "What happened?",
+				"NextDialogueName": "Response1"
+			},
+		
+		]
+	},
+	{
+		"Name": "Response1",
+		"text": "The lighthouse went out again. If we don't get it up and running again a lot of sailors are gonna be in danger.",
+		"options": [
+			{
+				"OptionText": "Do you know why it stopped working?",
+				"NextDialogueName": "Response2A"
+			},
+			{
+				"OptionText": "Anything I can do to help?",
+				"NextDialogueName": "Response2B"
+			}
+		]
+	},
+	{
+		"Name": "Response2A",
+		"text": "I haven't a clue. The old keeper might have finally kicked the bucket for all I know. ",
+		"options": [
+			{
+				"OptionText": "I see...",
+				"NextDialogueName": "Response1"
+			}
+		]
+	},
+	{
+		"Name": "Response2B",
+		"text": "Help? Well aren't you a regular saint! Don't get many people around here willing to pitch in. If you're serious, go speak to Charles. He works over on the docks and usually deals with this sort of thing.",
+		"options": [
+			{
+				"OptionText": "I suppose I'll be off then",
+				"NextDialogueName": "END"
+			}
+		]
+	}
+]

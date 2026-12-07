@@ -1,0 +1,52 @@
+[
+	{
+		"Name": "Start",
+		"text": "How did you get on with Charles? Did he tell you how to fix the lighthouse?",
+		"options": [
+			{
+				"OptionText": "Charles is an asshole.",
+				"NextDialogueName": "Response1A"
+			},
+			{
+				"OptionText": "He said the bulb needs to be replaced by hand.",
+				"NextDialogueName": "Response1B"
+			},
+		
+		]
+	},
+	{
+		"Name": "Response1A",
+		"text": "I know. We all know...",
+		"options": [
+			{
+				"OptionText": "He said the bulb needs to be replaced by hand.",
+				"NextDialogueName": "Response1B"
+			},
+			
+		]
+	},
+	{
+		"Name": "Response1B",
+		"text": "In that case I suppose you're gonna have to get to that lighthouse. The weather can be hard to predict out here so I suggest reinforcing the hull of your ship before you set off. Peter, down at the workshop should be able to spare a few parts for yout journey.",
+		"options": [
+			{
+				"OptionText": "I'll go see Peter then. Wish me luck!",
+				"NextDialogueName": "END"
+			}
+			{
+				"OptionText": "Do you know anything about the lighthouse keeper?",
+				"NextDialogueName": "Response2A"
+			}
+		]
+	},
+	{
+		"Name": "Response2A",
+		"text": "Can't say I do. He's been out there longer than anyone can remember. I'm shocked that some men can sustain themselves in such isolation.",
+		"options": [
+			{
+				"OptionText": "Odd... I'm off to talk to Peter then.",
+				"NextDialogueName": "END"
+			}
+		]
+	
+]

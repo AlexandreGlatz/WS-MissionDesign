@@ -1,0 +1,72 @@
+[
+	{
+		"Name": "Start",
+		"text": "Let me guess, your boat is out of fuel and you need the mighty and heroic Charles to save the day with a little bit of free gas? ",
+		"options": [
+			{
+				"OptionText": "Actually yes! That would be great.",
+				"NextDialogueName": "Response1"
+			},
+			{
+				"OptionText": "No, I've come to see about the problem with the lighthouse.",
+				"NextDialogueName": "Response1B"
+			},
+		
+		]
+	},
+	{
+		"Name": "Response1A",
+		"text": "It was a joke, get lost shithead.",
+		"options": [
+			{
+				"OptionText": "Christ, you are testy... The captain sent me to figure what's wrong with the old lighthouse.",
+				"NextDialogueName": "Response1B"
+			},
+			
+		]
+	},
+	{
+		"Name": "Response1B",
+		"text": "Well shit, why didn't you just say so? Yeah that old piece of junk is going out more and more often these days. I sent Tino out there near on a month ago and haven't heard shit back from him.",
+		"options": [
+			{
+				"OptionText": "Who's Tino?",
+				"NextDialogueName": "Response2A"
+			}
+			{
+				"OptionText": "What can I do to help?",
+				"NextDialogueName": "Response2B"
+			}
+		]
+	},
+	{
+		"Name": "Response2A",
+		"text": "An engineer that used to work around here. We sent him out the lighthouse the last time it went out but I haven't seen him since. Grimy little shit probably took the money from the job and got the hell away from this shithole.",
+		"options": [
+			{
+				"OptionText": "What can I do to help?",
+				"NextDialogueName": "Response2B"
+			}
+		]
+	}
+	{
+		"Name": "Response2B",
+		"text": "Only way to get that light shining again is to go replace the bulb by hand. But be careful, the sea is not a kind maiden. Go talk to the captain about gettin' your ship reinforced if you actually plan to head out there.",
+		"options": [
+			{
+				"OptionText": "Ok, I'll go and speak with him.",
+				"NextDialogueName": "Response2C"
+			}
+		]
+	}
+	{
+		"Name": "Response2C",
+		"text": "Yeah piss off. Oh, and good luck I guess. You'll need it.",
+		"options": [
+			{
+				"OptionText": "See ya...",
+				"NextDialogueName": "END"
+			}
+		]
+	}
+]
